@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Daily Rundown</title>
+    <link>https://jtt005.github.io/daily-rundown-feed/</link>
+    <atom:link href="https://jtt005.github.io/daily-rundown-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Tommy's personal morning briefing: his day, the news, and board games, movies and BattleTech.</description>
+    <language>en-us</language>
+    <itunes:author>Claude</itunes:author>
+    <itunes:image href="https://jtt005.github.io/daily-rundown-feed/cover.png"/>
+    <image><url>https://jtt005.github.io/daily-rundown-feed/cover.png</url><title>The Daily Rundown</title><link>https://jtt005.github.io/daily-rundown-feed/</link></image>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <item>
+      <title>Tuesday, December 8: Shutdown clock, Roman telescope first light, Asmodee goes shopping</title>
+      <description>Weather, your inbox, the Friday shutdown deadline, Roman telescope first images, Texas news, Asmodee buys Cocktail Games, box office and BattleTech.</description>
+      <pubDate>Tue, 08 Dec 2026 04:30:00 -0600</pubDate>
+      <guid isPermaLink="false">daily-rundown-2026-12-08</guid>
+      <enclosure url="https://jtt005.github.io/daily-rundown-feed/episodes/2026-12-08.mp3" length="5571884" type="audio/mpeg"/>
+      <itunes:duration>696</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
