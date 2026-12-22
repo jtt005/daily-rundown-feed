@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Tuesday, December 22: Storms tonight, a Starship catch, and Eisenkot meets Trump</title>
+      <description>Storms rolling into East Texas tonight, Starship tries to catch its ship this afternoon, Israel&#x27;s new prime minister at Mar-a-Lago, a child care proposal for stay-at-home parents, a new senator from Minnesota, a chip export bill, the Buffalo verdict, betting on war, the Christmas truce in Ukraine, Texas clears its rape kit backlog, Austin sues over a streaming tax, minor league Astros news, a Heat win in the Big Bash, Doomsday holds its record, Cast Away turns twenty-six, and a Fred Claus and Arthur Christmas double feature.</description>
+      <pubDate>Tue, 22 Dec 2026 04:30:00 -0600</pubDate>
+      <guid isPermaLink="false">daily-rundown-2026-12-22</guid>
+      <enclosure url="https://jtt005.github.io/daily-rundown-feed/episodes/2026-12-22.mp3" length="11555948" type="audio/mpeg"/>
+      <itunes:duration>1444</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Monday, December 21: Starship tries again, the Senate goes home, and goodbye to Frankie Valli</title>
       <description>The shortest day of the year, a Starship do-over this afternoon, storms aimed at Texas tomorrow, a stalled defense bill, a surveillance law, a new surgeon general, Cuba&#x27;s warning, Israel&#x27;s new leader at Mar-a-Lago, a hard night in Ukraine, Frankie Valli, college sports and Alief schools, minor league deals, Lance Morris&#x27;s five for eleven, Space Lab, a record weekend for Doomsday, Snow White at eighty-nine, and a double feature with Four Christmases and Scrooged.</description>
       <pubDate>Mon, 21 Dec 2026 04:30:00 -0600</pubDate>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">daily-rundown-2026-12-09</guid>
       <enclosure url="https://jtt005.github.io/daily-rundown-feed/episodes/2026-12-09.mp3" length="9700077" type="audio/mpeg"/>
       <itunes:duration>1212</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Tuesday, December 8: Shutdown clock, Roman telescope first light, Asmodee goes shopping</title>
-      <description>Weather, your inbox, the Friday shutdown deadline, Roman telescope first images, Texas news, Asmodee buys Cocktail Games, box office and BattleTech.</description>
-      <pubDate>Tue, 08 Dec 2026 04:30:00 -0600</pubDate>
-      <guid isPermaLink="false">daily-rundown-2026-12-08</guid>
-      <enclosure url="https://jtt005.github.io/daily-rundown-feed/episodes/2026-12-08.mp3" length="5572077" type="audio/mpeg"/>
-      <itunes:duration>696</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
