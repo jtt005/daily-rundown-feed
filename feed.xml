@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Friday, December 25: A Christmas Eve plea from the pope, a record box office, and your marathon&#x27;s finish line</title>
+      <description>A sunny Christmas and a calm Sunday for disc golf, Pope Leo&#x27;s Christmas Eve plea for unity, the busiest Christmas flying in twenty years, the chip bill on the president&#x27;s desk, Sam Altman&#x27;s call for an A.I. agency, Singapore and Megaspeed, and Nike and LeBron; in Texas, a lawsuit over ten-day immigration deadlines, a Monster energy drink case, state agencies back online after cyber incidents, and an Austin man released; the lockout and a Big Bash win for the Renegades; a record Avengers opening, Jumanji on Christmas, the end of the Christmas marathon, and Charlie Chaplin.</description>
+      <pubDate>Fri, 25 Dec 2026 04:30:00 -0600</pubDate>
+      <guid isPermaLink="false">daily-rundown-2026-12-25</guid>
+      <enclosure url="https://jtt005.github.io/daily-rundown-feed/episodes/2026-12-25.mp3" length="12712364" type="audio/mpeg"/>
+      <itunes:duration>1588</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Thursday, December 24: A farm bill signed, a caretaker for the U.N., and Lottie Moon&#x27;s Christmas Eve</title>
       <description>A second hard freeze and a sunny Christmas, the president signs the first farm bill since twenty eighteen, a judge pauses the deportation of Somali refugees, the I.C.E. officer in the Maine shooting is fired, the U.N. gets its first woman in charge, and China weighs rare earth curbs; in Texas, an East Texas tornado, a five-vote recount, big settlements, a voter roll fight and Boca Chica; the baseball lockout and the Big Bash; the last film of the Christmas marathon; and the story of Lottie Moon.</description>
       <pubDate>Thu, 24 Dec 2026 04:30:00 -0600</pubDate>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">daily-rundown-2026-12-12</guid>
       <enclosure url="https://jtt005.github.io/daily-rundown-feed/episodes/2026-12-12.mp3" length="9979436" type="audio/mpeg"/>
       <itunes:duration>1247</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Friday, December 11: Eisenkot ousts Netanyahu, shutdown deadline tonight, and the deal that made White Christmas</title>
-      <description>Israel swears in a new prime minister, inflation holds at three point seven percent after another Fed hike, the Senate races a midnight funding deadline, Texas news from Big Bend to DACA, a disc golf weekend check, and the story behind White Christmas.</description>
-      <pubDate>Fri, 11 Dec 2026 04:30:00 -0600</pubDate>
-      <guid isPermaLink="false">daily-rundown-2026-12-11</guid>
-      <enclosure url="https://jtt005.github.io/daily-rundown-feed/episodes/2026-12-11.mp3" length="9870188" type="audio/mpeg"/>
-      <itunes:duration>1233</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
