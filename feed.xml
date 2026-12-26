@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>Saturday, December 26: A Christmas truce tested, a spacewalk on Christmas Eve, and The Exorcist turns fifty-three</title>
+      <description>A warm, windy Saturday in Palestine and a Sunday School reminder, then the Russia-Ukraine Christmas truce, Cuba, Japan&#x27;s record payment for U.S. troops, a Christmas Eve spacewalk to fix the space station&#x27;s cooling, and the nation&#x27;s health care bill; in Texas, Christmas Eve pardons, a cleared evidence backlog and inauguration plans; the lockout goes quiet and the Big Bash Boxing Day doubleheader; a crowdfunding year in review; and Christmas at the box office, with The Exorcist&#x27;s opening day in film history.</description>
+      <pubDate>Sat, 26 Dec 2026 04:30:00 -0600</pubDate>
+      <guid isPermaLink="false">daily-rundown-2026-12-26</guid>
+      <enclosure url="https://jtt005.github.io/daily-rundown-feed/episodes/2026-12-26.mp3" length="11766188" type="audio/mpeg"/>
+      <itunes:duration>1470</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Friday, December 25: A Christmas Eve plea from the pope, a record box office, and your marathon&#x27;s finish line</title>
       <description>A sunny Christmas and a calm Sunday for disc golf, Pope Leo&#x27;s Christmas Eve plea for unity, the busiest Christmas flying in twenty years, the chip bill on the president&#x27;s desk, Sam Altman&#x27;s call for an A.I. agency, Singapore and Megaspeed, and Nike and LeBron; in Texas, a lawsuit over ten-day immigration deadlines, a Monster energy drink case, state agencies back online after cyber incidents, and an Austin man released; the lockout and a Big Bash win for the Renegades; a record Avengers opening, Jumanji on Christmas, the end of the Christmas marathon, and Charlie Chaplin.</description>
       <pubDate>Fri, 25 Dec 2026 04:30:00 -0600</pubDate>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">daily-rundown-2026-12-13</guid>
       <enclosure url="https://jtt005.github.io/daily-rundown-feed/episodes/2026-12-13.mp3" length="9961580" type="audio/mpeg"/>
       <itunes:duration>1245</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Saturday, December 12: shutdown averted, holiday ceasefires in Ukraine, and the movie narrated by an Oscar</title>
-      <description>The Senate keeps the government open through March, Putin agrees to holiday ceasefires, a court rules for Senator Mark Kelly, Texas news on hemp and Boca Chica, PAX Unplugged heads to Houston, and the only film ever narrated by an Academy Award.</description>
-      <pubDate>Sat, 12 Dec 2026 04:30:00 -0600</pubDate>
-      <guid isPermaLink="false">daily-rundown-2026-12-12</guid>
-      <enclosure url="https://jtt005.github.io/daily-rundown-feed/episodes/2026-12-12.mp3" length="9979436" type="audio/mpeg"/>
-      <itunes:duration>1247</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
